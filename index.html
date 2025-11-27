@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- link de fuente google fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- link de nuestro css externo -->
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>BIG BAG</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo">
+        <a href="index.html"
+          ><img
+            src="./img/logo-bigbag.png"
+            alt="logo de la tienda de ecommerce Carteras y accesorios"
+            title="Tienda Big Bag"
+        /></a>
+        <span><a href="index.html"
+          >
+        Tienda Big Bag</a></span>
+      </div>
+      
+      </p>
+      <nav class="header__nav">
+        <ul>
+          <li><a href="./index.html" title="Inicio">Inicio</a></li>
+          <!--<li><a href="./nosotros.html">Nosotros</a></li>-->
+          <li><a href="./pages/productos.html" title="Productos">Productos</a></li>
+          <li><a href="./pages/pagos.html" title="Pagos">Pagos</a></li>
+          <li><a href="./pages/envios.html" title="Envios">Envios</a></li>
+          <li><a href="./pages/novedades.html" title="Novedades">Novedades</a></li>
+          <li><a href="./pages/contacto.html" title="Contacto">Contacto</a></li>
+          <li><a href="./pages/carrito.html"class="carrito-icono" title="Carrito"> 🛒 <span id="contador-carrito">0</span> Carrito</a></li>
+        </ul>
+      </nav>
+      <nav class="header__nav1">
+        <ul>
+          <li><a href="./pages/login.html"> <img
+                src="./img/acceso1.png"
+                alt="Logo de Acceso"
+                class="social-icon"
+                title ="Acceso"
+              /> </a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <h1 class="titulo-home">
+        Bienvenidos a la nuestra tienda de Carteras y accesorios
+      </h1>
+      <h2>Quienes somos</h2>
+      <p class="parrafo-home">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aliquid quas
+        optio dolorum quos pariatur sint culpa vitae incidunt sequi delectus
+        repellat minima quam, consectetur eaque voluptate eum veniam debitis
+        nostrum, assumenda cum! Blanditiis nam qui natus molestias. Porro
+        tempora soluta fuga rem quaerat explicabo. Culpa laboriosam a vitae
+        quisquam nesciunt.
+      </p>
+
+      <!-- <br> provisorio, hasta ver margin y padding -->
+      <br />
+      <h2>Que hacemos</h2>
+      <p class="parrafo-home">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aliquid quas
+        optio dolorum quos pariatur sint culpa vitae incidunt sequi delectus
+        repellat minima quam, consectetur eaque voluptate eum veniam debitis
+        nostrum, assumenda cum! Blanditiis nam qui natus molestias. Porro
+        tempora soluta fuga rem quaerat explicabo. Culpa laboriosam a vitae
+        quisquam nesciunt.
+      </p>
+      <section class="productos-home">
+        <h2>Algunos de nuestros productos</h2>
+
+        <div id="contenedor-tarjetas" class="contenedor-tarjetas">  
+          <!-- <article class="tarjeta-producto">
+            <h3>DLC: IVADA</h3>
+            <img
+              src="./images/pequeno-bolso-en-el-estudio-de-naturaleza-muerta.jpg"
+              alt="Portada de juego The Finals"
+            />
+            <h4>The Finals game</h4>
+            <p>Precio: $40</p>
+            <div class="botonera">
+              <a href="./pages/detalle-producto.html">
+                <button class="item">Características</button>
+              </a>
+              <a href="#">
+                <button class="item">Compartir</button>
+              </a>
+              <a href="./pages/carrito.html">
+                <button class="item">Agregar al carrito</button>
+              </a>
+            </div>
+          </article>
+
+          <article class="tarjeta-producto">
+            <h3>DLC: IVADA</h3>
+            <img
+              src="./images/expositor-de-bolsos-de-mujer-levitando.jpg"
+              alt="DLC juego The Finals"
+            />
+            <h4>DLC: Drifter</h4>
+            <p>Precio: $10</p>
+            <div class="botonera">
+              <a href="./pages/detalle-producto.html">
+                <button class="item">Características</button>
+              </a>
+              <a href="#">
+                <button class="item">Compartir</button>
+              </a>
+              <a href="./pages/carrito.html">
+                <button class="item">Agregar al carrito</button>
+              </a>
+            </div>
+          </article>
+
+          <article class="tarjeta-producto">
+            <h3>DLC: IVADA</h3>
+            <img
+              src="./images/azulejos-de-estetica-mediterranea-con-bolso-de-mujer.jpg"
+              alt="DLC de juego The Finals"
+            />
+            <h4>DLC: IVADA</h4>
+            <p>Precio: $10</p>
+            <div class="botonera">
+              <a href="./pages/detalle-producto.html">
+                <button class="item">Características</button>
+              </a>
+              <a href="#">
+                <button class="item">Compartir</button>
+              </a>
+              <a href="./pages/carrito.html">
+                <button class="item">Agregar al carrito</button>
+              </a>
+            </div>
+          </article>
+          <article class="tarjeta-producto">
+            <h3>Precio: $10</h3>
+            <img
+              src="./images/bolsa-colgada-de-un-mueble-en-el-interior.jpg"
+              alt="DLC de juego The Finals"
+            />
+            <h4>DLC: Ops set</h4>
+            <p>Precio: $10</p>
+            <div class="botonera">
+              <a href="./pages/detalle-producto.html">
+                <button class="item">Características</button>
+              </a>
+              <a href="#">
+                <button class="item">Compartir</button>
+              </a>
+              <a href="./pages/carrito.html">
+                <button class="item">Agregar al carrito</button>
+              </a>
+            </div>
+          </article> -->
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <nav>
+        <ul class="social-list1">
+          <li>
+            <a href="https://www.facebook.com/" target="_blank">
+              <img
+                src="./img/facebook.png"
+                alt="Logo de Facebook"
+                class="social-icon"
+                title ="Red Facebook"
+              />
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/" target="_blank">
+              <img
+                src="./img/instagram.png"
+                alt="Logo de Instagram"
+                class="social-icon"
+                title ="Red Instagram"
+              />
+            </a>
+          </li>
+          <li>
+            <a href="https://www.youtube.com/" target="_blank">
+              <img
+                src="./img/youtube.png"
+                alt="Logo de Facebook"
+                class="social-icon"
+                title ="Red YouTube"
+              />
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/" target="_blank">
+              <img
+                src="./img/linkedin.png"
+                alt="Logo de LinkedIn"
+                class="social-icon"
+                title ="Red LinkedIn"
+              />
+            </a>
+          </li>
+          <li>
+            <a href="https://www.tiktok.com/" target="_blank">
+              <img
+                src="./img/tiktok.png"
+                alt="Logo de Tiktok"
+                class="social-icon"
+                title ="Red Tiktok"
+              />
+            </a>
+          </li>
+          <li>
+            <a href="https://www.whatsapp.com/" target="_blank">
+              <img
+                src="./img/whatsapp.png"
+                alt="Logo de whatsapp"
+                class="social-icon"
+                title ="Red Whatsapp" 
+              />
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!--<p>&copy; Diseño y Desarrollo - Fede</p>-->
+      <nav class="footer__nav1 a">
+        <ul>
+          <li>
+            <!--<a href="./preguntas-frecuentes.html">Preguntas frecuentes</a>-->
+            <!--<a href="./enconstruccion.html">Preguntas frecuentes</a>-->
+            <a href="#">Preguntas frecuentes</a>
+          </li>
+          <li>
+            <!--<a href="./politica-privacidad.html">Política de privacidad</a>-->
+            <!--<a href="./enconstruccion.html">Política de privacidad</a>-->
+            <a href="#">Política de privacidad</a>
+          </li>
+          <li>
+            <!--<a href="./terminos-condiciones.html">Términos y condiciones</a>-->
+            <!--<a href="./enconstruccion.html">Términos y condicionesd</a>-->
+            <a href="#">Términos y condiciones</a>
+          </li>
+        </ul>
+      </nav>
+    </footer>
+    <script type="module" src="./js/index.js"></script>
+  </body>
+</html>
